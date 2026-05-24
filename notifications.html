@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notifications — Blooming Sparrow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar" aria-label="Main navigation">
+    <a href="index.html" class="sb-logo" aria-label="Home"><img src="images/logo.png" alt="Blooming Sparrow"></a>
+    <a href="index.html" class="sb-icon" data-tip="Home" aria-label="Home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 01-1 1H4a1 1 0 01-1-1z"/><path d="M9 21V12h6v9"/></svg></a>
+    <a href="categories.html" class="sb-icon" data-tip="Categories" aria-label="Categories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></a>
+    <a href="wishlist.html" class="sb-icon" data-tip="Wishlist" aria-label="Wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></a>
+    <div class="sb-divider"></div>
+    <a href="notifications.html" class="sb-icon active" data-tip="Notifications" aria-label="Notifications"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg></a>
+    <a href="messages.html" class="sb-icon" data-tip="Messages" aria-label="Messages"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></a>
+    <div class="sb-spacer"></div>
+    <a href="#" class="sb-icon" data-tip="Settings" aria-label="Settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg></a>
+  </aside>
+
+  <div class="main">
+    <div class="top-bar">
+      <div class="search-wrap" role="search">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="search" id="search-input" placeholder="Search art, craft, category…" aria-label="Search" autocomplete="off">
+      </div>
+    </div>
+
+    <main class="inner-page" id="main-content">
+      <div class="page-header">
+        <h1 class="page-title">Notifications</h1>
+        <button class="mark-all-btn" id="mark-all-btn" onclick="markAllRead()">Mark all as read</button>
+      </div>
+
+      <div class="notif-list" id="notif-list" role="list">
+        <div class="notif-item unread" role="listitem" tabindex="0">
+          <div class="notif-icon notif-icon--new">✦</div>
+          <div class="notif-body">
+            <div class="notif-text"><strong>New Arrival:</strong> "Peacock Rogan Canvas" has just been added to our Rogan Art collection.</div>
+            <div class="notif-meta">2 hours ago</div>
+          </div>
+          <div class="notif-thumb"><img src="images/rogan_1.png" alt="Peacock Rogan Canvas"></div>
+        </div>
+        <div class="notif-item unread" role="listitem" tabindex="0">
+          <div class="notif-icon notif-icon--enquiry">✉</div>
+          <div class="notif-body">
+            <div class="notif-text"><strong>Enquiry Received:</strong> Thank you for your enquiry about "Brass Temple Bell". Our team will respond within 24 hours.</div>
+            <div class="notif-meta">Yesterday, 4:30 PM</div>
+          </div>
+          <div class="notif-thumb"><img src="images/bell_1.png" alt="Brass Temple Bell"></div>
+        </div>
+        <div class="notif-item" role="listitem" tabindex="0">
+          <div class="notif-icon notif-icon--sale">%</div>
+          <div class="notif-body">
+            <div class="notif-text"><strong>Special Offer:</strong> Free shipping on all Shola Art orders this week. Explore our collection today!</div>
+            <div class="notif-meta">2 days ago</div>
+          </div>
+          <div class="notif-thumb"><img src="images/shola_1.png" alt="Shola Art"></div>
+        </div>
+        <div class="notif-item" role="listitem" tabindex="0">
+          <div class="notif-icon notif-icon--new">✦</div>
+          <div class="notif-body">
+            <div class="notif-text"><strong>New Collection:</strong> Our Bird Making series has expanded — 2 new handcrafted sculptures are now available.</div>
+            <div class="notif-meta">3 days ago</div>
+          </div>
+          <div class="notif-thumb"><img src="images/bird_2.png" alt="Bird Making"></div>
+        </div>
+        <div class="notif-item" role="listitem" tabindex="0">
+          <div class="notif-icon notif-icon--wishlist">♡</div>
+          <div class="notif-body">
+            <div class="notif-text"><strong>Wishlist Alert:</strong> "Wire Peacock Sculpture" is in high demand. Limited pieces available.</div>
+            <div class="notif-meta">4 days ago</div>
+          </div>
+          <div class="notif-thumb"><img src="images/bird_2.png" alt="Wire Peacock"></div>
+        </div>
+        <div class="notif-item" role="listitem" tabindex="0">
+          <div class="notif-icon notif-icon--sale">★</div>
+          <div class="notif-body">
+            <div class="notif-text"><strong>Welcome to Blooming Sparrow!</strong> Discover India's most exquisite handcrafted arts across 7 curated collections.</div>
+            <div class="notif-meta">1 week ago</div>
+          </div>
+          <div class="notif-thumb notif-logo"><img src="images/logo.png" alt="Blooming Sparrow"></div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-logo"><img src="images/logo.png" alt="Blooming Sparrow"><span>Blooming Sparrow</span></div>
+        <p class="footer-copy">© 2025 Blooming Sparrow. Handcrafted with ♥ in India.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="main.js"></script>
+  <script>
+  function markAllRead() {
+    document.querySelectorAll('.notif-item.unread').forEach(n => n.classList.remove('unread'));
+    const btn = document.getElementById('mark-all-btn');
+    btn.textContent = 'All read ✓'; btn.style.color = 'var(--accent)';
+  }
+  </script>
+</body>
+</html>

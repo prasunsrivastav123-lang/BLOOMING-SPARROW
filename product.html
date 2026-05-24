@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product — Blooming Sparrow</title>
+  <meta name="description" content="Handcrafted Indian art piece from Blooming Sparrow.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══ LEFT SIDEBAR ══ -->
+  <aside class="sidebar" aria-label="Main navigation">
+    <a href="index.html" class="sb-logo" id="sb-logo" aria-label="Blooming Sparrow Home">
+      <img src="images/logo.png" alt="Blooming Sparrow">
+    </a>
+    <a href="index.html" class="sb-icon" id="sb-home" data-tip="Home" aria-label="Home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+        <path d="M3 9.5L12 3l9 6.5V20a1 1 0 01-1 1H4a1 1 0 01-1-1z"/>
+        <path d="M9 21V12h6v9"/>
+      </svg>
+    </a>
+    <a href="categories.html" class="sb-icon" id="sb-categories" data-tip="Categories" aria-label="Categories">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+        <rect x="3" y="3" width="7" height="7" rx="1"/>
+        <rect x="14" y="3" width="7" height="7" rx="1"/>
+        <rect x="3" y="14" width="7" height="7" rx="1"/>
+        <rect x="14" y="14" width="7" height="7" rx="1"/>
+      </svg>
+    </a>
+    <a href="wishlist.html" class="sb-icon" id="sb-wishlist" data-tip="Wishlist" aria-label="Wishlist">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+        <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+      </svg>
+    </a>
+    <div class="sb-divider"></div>
+    <a href="notifications.html" class="sb-icon" id="sb-bell" data-tip="Notifications" aria-label="Notifications">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+        <path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+        <path d="M13.73 21a2 2 0 01-3.46 0"/>
+      </svg>
+    </a>
+    <a href="messages.html" class="sb-icon" id="sb-message" data-tip="Messages" aria-label="Messages">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+        <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+      </svg>
+    </a>
+    <div class="sb-spacer"></div>
+    <a href="#" class="sb-icon" id="sb-settings" data-tip="Settings" aria-label="Settings">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+        <circle cx="12" cy="12" r="3"/>
+        <path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/>
+      </svg>
+    </a>
+  </aside>
+
+  <!-- ══ MAIN CONTENT ══ -->
+  <div class="main">
+
+    <!-- Search bar -->
+    <div class="top-bar">
+      <div class="search-wrap" role="search">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input type="search" id="search-input" placeholder="Search art, craft, category…" aria-label="Search" autocomplete="off">
+      </div>
+    </div>
+
+    <!-- Product Content -->
+    <main class="product-page" id="main-content" aria-label="Product detail">
+      <button class="back-btn" id="back-btn" onclick="history.back()" aria-label="Go back">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <polyline points="15 18 9 12 15 6"/>
+        </svg>
+        Back to Gallery
+      </button>
+      <div id="product-content" role="region" aria-label="Product information">
+        <div style="text-align:center;padding:6rem 2rem;color:var(--t3);font-family:var(--fd);font-size:1.25rem;font-style:italic">Loading…</div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <img src="images/logo.png" alt="Blooming Sparrow">
+          <span>Blooming Sparrow</span>
+        </div>
+        <p class="footer-copy">© 2025 Blooming Sparrow. Handcrafted with ♥ in India.</p>
+      </div>
+    </footer>
+
+  </div><!-- /main -->
+
+  <!-- ══ ENQUIRY MODAL ══ -->
+  <div class="modal-backdrop" id="enquiry-modal" role="dialog" aria-modal="true" aria-labelledby="modal-heading">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">✕</button>
+      <h2 class="modal-title" id="modal-heading">Enquire About This Piece</h2>
+      <p class="modal-sub">We'll get back to you within 24 hours.</p>
+      <form id="enquiry-form" novalidate>
+        <div class="form-group">
+          <label for="modal-name">Your Name</label>
+          <input type="text" id="modal-name" placeholder="Enter your name" required>
+        </div>
+        <div class="form-group">
+          <label for="modal-email">Email Address</label>
+          <input type="email" id="modal-email" placeholder="you@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="modal-subject">Subject</label>
+          <input type="text" id="modal-subject" placeholder="Subject" required>
+        </div>
+        <div class="form-group">
+          <label for="modal-message">Message</label>
+          <textarea id="modal-message" placeholder="Tell us what you'd like to know…"></textarea>
+        </div>
+        <button type="submit" class="modal-submit" id="modal-submit-btn">Send Enquiry</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

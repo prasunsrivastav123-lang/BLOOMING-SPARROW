@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Messages — Blooming Sparrow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar" aria-label="Main navigation">
+    <a href="index.html" class="sb-logo" aria-label="Home"><img src="images/logo.png" alt="Blooming Sparrow"></a>
+    <a href="index.html" class="sb-icon" data-tip="Home" aria-label="Home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 01-1 1H4a1 1 0 01-1-1z"/><path d="M9 21V12h6v9"/></svg></a>
+    <a href="categories.html" class="sb-icon" data-tip="Categories" aria-label="Categories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></a>
+    <a href="wishlist.html" class="sb-icon" data-tip="Wishlist" aria-label="Wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></a>
+    <div class="sb-divider"></div>
+    <a href="notifications.html" class="sb-icon" data-tip="Notifications" aria-label="Notifications"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg></a>
+    <a href="messages.html" class="sb-icon active" data-tip="Messages" aria-label="Messages"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></a>
+    <div class="sb-spacer"></div>
+    <a href="#" class="sb-icon" data-tip="Settings" aria-label="Settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg></a>
+  </aside>
+
+  <div class="main">
+    <div class="top-bar">
+      <div class="search-wrap" role="search">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="search" id="search-input" placeholder="Search messages…" aria-label="Search" autocomplete="off">
+      </div>
+    </div>
+
+    <main class="inner-page msg-layout" id="main-content">
+      <!-- Thread list -->
+      <div class="msg-sidebar" id="msg-sidebar" role="list" aria-label="Message threads">
+        <div class="msg-sidebar-header">
+          <h1 class="page-title" style="font-size:1.5rem">Messages</h1>
+        </div>
+
+        <div class="msg-thread active" data-thread="1" role="listitem" tabindex="0" onclick="openThread(1)" aria-label="Blooming Sparrow Team">
+          <div class="thread-avatar"><img src="images/logo.png" alt="Blooming Sparrow"></div>
+          <div class="thread-info">
+            <div class="thread-name">Blooming Sparrow Team</div>
+            <div class="thread-preview">Your enquiry about "Brass Temple Bell" has been received…</div>
+          </div>
+          <div class="thread-meta">
+            <div class="thread-time">2h ago</div>
+            <div class="thread-badge">2</div>
+          </div>
+        </div>
+
+        <div class="msg-thread" data-thread="2" role="listitem" tabindex="0" onclick="openThread(2)" aria-label="Khatri Family Workshop">
+          <div class="thread-avatar thread-avatar--art"><img src="images/rogan_1.png" alt="Rogan Art"></div>
+          <div class="thread-info">
+            <div class="thread-name">Khatri Family Workshop</div>
+            <div class="thread-preview">Namaste! We are happy to answer your questions about…</div>
+          </div>
+          <div class="thread-meta">
+            <div class="thread-time">Yesterday</div>
+          </div>
+        </div>
+
+        <div class="msg-thread" data-thread="3" role="listitem" tabindex="0" onclick="openThread(3)" aria-label="Artisan Support">
+          <div class="thread-avatar thread-avatar--support">♻</div>
+          <div class="thread-info">
+            <div class="thread-name">Artisan Support</div>
+            <div class="thread-preview">Thank you for your order enquiry. We will ship within…</div>
+          </div>
+          <div class="thread-meta">
+            <div class="thread-time">3 days ago</div>
+          </div>
+        </div>
+
+        <div class="msg-empty-threads">
+          <p>Start a conversation by enquiring<br>about any art piece.</p>
+          <a href="index.html" class="wl-browse-btn" style="margin-top:.75rem">Browse Gallery</a>
+        </div>
+      </div>
+
+      <!-- Chat window -->
+      <div class="msg-chat" id="msg-chat" role="main" aria-label="Chat window">
+        <div class="chat-header" id="chat-header">
+          <div class="chat-avatar"><img src="images/logo.png" alt="Blooming Sparrow"></div>
+          <div class="chat-info">
+            <div class="chat-name">Blooming Sparrow Team</div>
+            <div class="chat-status">Typically replies within 24 hours</div>
+          </div>
+        </div>
+
+        <div class="chat-messages" id="chat-messages" role="log" aria-live="polite">
+          <div class="chat-date-divider">Today</div>
+
+          <div class="chat-msg chat-msg--them">
+            <div class="msg-bubble">Welcome to Blooming Sparrow! 🌟 How can we help you today?</div>
+            <div class="msg-time">10:00 AM</div>
+          </div>
+
+          <div class="chat-msg chat-msg--me">
+            <div class="msg-bubble">Hi! I'm interested in the Brass Temple Bell. Is it still available?</div>
+            <div class="msg-time">10:15 AM</div>
+          </div>
+
+          <div class="chat-msg chat-msg--them">
+            <div class="msg-bubble">Yes, the Brass Temple Bell is available! It is handcast by our Thathera artisans in Varanasi. Would you like to know more about its dimensions or customisation options?</div>
+            <div class="msg-time">10:17 AM</div>
+          </div>
+
+          <div class="chat-msg chat-msg--me">
+            <div class="msg-bubble">That sounds wonderful. What is the shipping time to Mumbai?</div>
+            <div class="msg-time">10:22 AM</div>
+          </div>
+
+          <div class="chat-msg chat-msg--them">
+            <div class="msg-bubble">Shipping to Mumbai typically takes 3–5 business days. We use insured courier service and each piece is carefully packed in protective material. 📦</div>
+            <div class="msg-time">10:24 AM</div>
+          </div>
+        </div>
+
+        <form class="chat-input-wrap" id="chat-form" onsubmit="sendMessage(event)" novalidate>
+          <input type="text" id="chat-input" class="chat-input" placeholder="Type a message…" aria-label="Type a message" autocomplete="off">
+          <button type="submit" class="chat-send" id="chat-send" aria-label="Send message">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+        </form>
+      </div>
+    </main>
+
+    <footer class="site-footer" style="display:none"></footer>
+  </div>
+
+  <script src="main.js"></script>
+  <script>
+  function openThread(id) {
+    document.querySelectorAll('.msg-thread').forEach(t => t.classList.remove('active'));
+    document.querySelector(`.msg-thread[data-thread="${id}"]`).classList.add('active');
+    document.getElementById('msg-sidebar').classList.add('thread-selected');
+  }
+
+  function sendMessage(e) {
+    e.preventDefault();
+    const input = document.getElementById('chat-input');
+    const text = input.value.trim();
+    if (!text) return;
+    const msgs = document.getElementById('chat-messages');
+    const now = new Date().toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'});
+    const div = document.createElement('div');
+    div.className = 'chat-msg chat-msg--me';
+    div.innerHTML = `<div class="msg-bubble">${text}</div><div class="msg-time">${now}</div>`;
+    msgs.appendChild(div);
+    input.value = '';
+    msgs.scrollTop = msgs.scrollHeight;
+    setTimeout(() => {
+      const reply = document.createElement('div');
+      reply.className = 'chat-msg chat-msg--them';
+      reply.innerHTML = `<div class="msg-bubble">Thank you for your message! Our team will get back to you shortly. 🙏</div><div class="msg-time">${now}</div>`;
+      msgs.appendChild(reply);
+      msgs.scrollTop = msgs.scrollHeight;
+    }, 1200);
+  }
+  </script>
+</body>
+</html>
